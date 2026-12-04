@@ -1,0 +1,8 @@
+{
+    "include": ["main.py", "asymmetrical.py", "symmetrical.py", "modes.py", "rw.py", "tests"],
+    "exclude": [".venv", "**/__pycache__"],
+    "pythonVersion": "3.12",
+    "typeCheckingMode": "standard",
+    "venvPath": ".",
+    "venv": ".venv"
+}
